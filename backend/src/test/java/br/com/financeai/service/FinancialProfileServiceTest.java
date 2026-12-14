@@ -49,7 +49,7 @@ class FinancialProfileServiceTest {
 
         assertEquals(FinancialProfile.EM_RISCO, response.perfilFinanceiro());
         assertBigDecimalEquals(BigDecimal.valueOf(120.00), response.nivelEndividamento());
-        assertEquals(SavingFrequency.BAIXA, response.frequenciaPoupanca());
+        assertEquals(SavingFrequency.NENHUMA, response.frequenciaPoupanca());
 
         assertTrue(response.recomendacoes()
                 .contains("Suas despesas superaram suas receitas neste período."));
